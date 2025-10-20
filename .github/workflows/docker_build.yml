@@ -28,7 +28,7 @@ jobs:
         with:
           context: ./
           push: true
-           dockerfile: ./Dockerfile  
+          # dockerfile: ./Dockerfile  
           tags: felipebarbosadelima/webacademy:latest
 
   deploy:
